@@ -1,10 +1,10 @@
-[![MSBuild](https://github.com/lammertb/libfins/actions/workflows/msbuild.yml/badge.svg)](https://github.com/lammertb/libfins/actions/workflows/msbuild.yml)
-[![Windows](https://github.com/lammertb/libfins/actions/workflows/cmake-windows.yml/badge.svg)](https://github.com/lammertb/libfins/actions/workflows/cmake-windows.yml)
-[![Linux](https://github.com/lammertb/libfins/actions/workflows/cmake.yml/badge.svg)](https://github.com/lammertb/libfins/actions/workflows/cmake.yml)
-[![MacOS](https://github.com/lammertb/libfins/actions/workflows/cmake-macos.yml/badge.svg)](https://github.com/lammertb/libfins/actions/workflows/cmake-macos.yml)
-[![Android](https://github.com/lammertb/libfins/actions/workflows/msbuild-android.yml/badge.svg)](https://github.com/lammertb/libfins/actions/workflows/msbuild-android.yml)
-
 # Libfins - Multi platform MIT licensed FINS library in C
+
+> [!IMPORTANT]
+> As of 26 December 2026, this repository is archived and read-only. The reason is that with the current advancements in AI, the importance of open source has shifted from being useful to the community to being useful to large corporations that train their greedy models on it while feeding their investors.
+> 
+> *Lammert Bies*
+
 Libfins is a multi platform library with routines to communicate with Omron PLCs
 over the FINS protocol. FINS is an inter-PLC protocol which allows hardware layer independent exchange of
 data between PLCs. Omron PLCs support the exchange of data over serial lines, TCP, UDP and bus systems.
